@@ -10,7 +10,7 @@
 
 ## 소개
 
-정희진입니다. 소프트웨어 마에스트로 17기로 활동하고 있습니다. 백엔드는 Java와 Spring Boot로 시작했고, 지금은 Swift로 macOS 앱을 내놓고 있습니다. 메뉴바 포모도로 타이머 Pomopet을 만들어 Homebrew로 배포하고 있습니다. 오픈소스 macOS 앱 CodexBar에도 기여하고 있습니다.
+Java와 Spring Boot로 백엔드를 시작했고, 지금은 Swift로 macOS 앱을 만들고 있습니다. 메뉴바 포모도로 타이머 Pomopet을 만들어 Homebrew로 배포하고 있고, 오픈소스 기여에도 관심이 많습니다.
 
 ## 오픈소스 기여
 

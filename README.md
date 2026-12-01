@@ -10,7 +10,7 @@
 
 ## About me
 
-I'm Heejin, currently in the 17th cohort of Software Maestro, a software talent program run by Korea's Ministry of Science and ICT. I started on the backend with Java and Spring Boot, and these days I ship macOS apps in Swift. I built Pomopet, a menu-bar Pomodoro timer, and put it on Homebrew. I also contribute to CodexBar, an open-source macOS app.
+I started on the backend with Java and Spring Boot, and these days I ship macOS apps in Swift. I built Pomopet, a menu-bar Pomodoro timer, and put it on Homebrew. I'm also interested in contributing to open source.
 
 ## Open source contributions
 
